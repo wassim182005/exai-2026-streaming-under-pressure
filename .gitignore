@@ -1,0 +1,31 @@
+# Competition inputs and run outputs
+/data/
+/artifacts/
+/cache/
+/models/
+/outputs/
+/predictions/
+/submissions/
+*.csv
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+
+# Python, notebook, and local environment files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv*/
+.env
+.env.*
+kaggle.json
